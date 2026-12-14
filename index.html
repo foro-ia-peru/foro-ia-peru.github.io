@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foro IA, riesgos y ley</title>
+<meta name="claude:search" content="Institutional event page for an invitation-only convening in Lima on whether Peru is ready for advanced AI in 2027. Lists key facts, speaker roles, a timed programme with key questions per session, practical information and FAQ. White and red, single column, in Spanish with an English toggle. Also a policy conference page or event microsite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:light;
+--bg:#ffffff;--ink:#161616;--mute:#555555;
+--line:#e2e2e2;--red:#b5121b;--tint:#fbf3f3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+html[lang=es] body [lang=en],html[lang=en] body [lang=es]{display:none}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.12;margin:0}
+h2{font-size:clamp(26px,3.2vw,32px);margin:0 0 16px;padding-top:44px;border-top:1px solid var(--line)}
+h3{font-size:20px;font-weight:600}
+h4{font:600 15px/1.4 Inter,sans-serif;margin:16px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:4px}
+.top{border-top:6px solid var(--red);border-bottom:1px solid var(--line)}
+.top .in{max-width:1120px;margin:0 auto;padding:14px max(4vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.org{font-weight:600;font-size:15px;letter-spacing:.01em}
+.lang{display:flex;gap:4px}
+.lang button{font:600 14px Inter,sans-serif;background:none;border:1px solid var(--line);color:var(--ink);padding:8px 12px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.page{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px) 64px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px}
+@media(max-width:900px){.page{grid-template-columns:1fr;gap:0}}
+.toc{position:sticky;top:24px;align-self:start;padding-top:40px;font-size:15px}
+.toc b{display:block;margin-bottom:10px;font-size:14px;color:var(--mute);font-weight:600}
+.toc a{display:block;color:var(--ink);text-decoration:none;padding:6px 0 6px 12px;border-left:2px solid var(--line)}
+.toc a:hover{border-left-color:var(--red);color:var(--red)}
+@media(max-width:900px){.toc{position:static;padding-top:24px}.toc nav{display:flex;flex-wrap:wrap;gap:4px 16px}.toc a{border:0;padding:6px 0}}
+main{max-width:760px}
+.hero{padding-top:40px}
+.kicker{font-size:15px;font-weight:600;color:var(--red);margin-bottom:14px}
+h1{font-size:clamp(34px,4.6vw,48px);margin-bottom:18px}
+.intro{font-size:19px;line-height:1.55;color:var(--mute);margin-bottom:22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;font-size:15px;margin-bottom:22px}
+.date{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid var(--red);color:var(--red);width:64px;height:64px;font-weight:600;line-height:1}
+.date b{font:700 26px "Source Serif 4",serif}
+.date span{font-size:12px;margin-top:3px}
+.hosts{list-style:none;padding:0;margin:0 0 24px;font-size:15px;color:var(--mute)}
+.hosts li{margin:0 0 4px}.hosts strong{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.btn.alt{background:none;color:var(--red);border:1px solid var(--red);margin-left:8px}
+.access{font-size:15px;color:var(--mute);margin-top:14px}
+dl.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:8px 0 0;padding:18px 0;border-block:1px solid var(--line)}
+dl.info div{padding:0 18px;border-left:1px solid var(--line)}
+dl.info div:first-child{padding-left:0;border-left:0}
+dl.info dt{font-size:13px;color:var(--mute);margin-bottom:2px}
+dl.info dd{margin:0;font-weight:500}
+@media(max-width:640px){dl.info{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 0}dl.info div:nth-child(3){padding-left:0;border-left:0}}
+.apply{margin-top:28px}
+.apply-h{font:600 clamp(22px,2.6vw,26px)/1.25 "Source Serif 4",Georgia,serif;margin-bottom:8px}
+.apply p:not(.apply-h){color:var(--mute)}
+.note{font-size:15px;color:var(--mute)}
+.spk{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.spk li{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line);margin:0}
+.spk h3{font:600 17px/1.35 Inter,sans-serif;color:var(--ink)}
+.spk p{margin:0;font-size:16px}
+.spk .role{margin-top:4px;color:var(--mute);font-size:15px}
+.spk .tbc{color:var(--mute)}
+@media (max-width:640px){.spk li{grid-template-columns:1fr}}
+ol.angles{padding-left:22px}ol.angles li{margin-bottom:10px}
+.prog{list-style:none;padding:0;margin:0}
+.prog>li{display:block;padding:18px 0;border-bottom:1px solid var(--line);margin:0}
+.prog .t{font-weight:600;font-variant-numeric:tabular-nums}
+.prog .fmt{display:inline-block;font-size:13px;font-weight:600;color:var(--red);border:1px solid var(--red);padding:1px 8px;margin:6px 0 8px}
+.prog .who{font-size:15px;margin:0 0 4px}
+.prog .minor h3{font:500 16px Inter,sans-serif;color:var(--mute)}
+@media(max-width:560px){.prog>li{grid-template-columns:1fr;gap:4px}}
+.box{background:var(--tint);border-left:4px solid var(--red);padding:16px 20px;margin:8px 0 14px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;list-style-position:outside}
+details p{margin:10px 0 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <span class="org"><span lang="es">Foro: IA, riesgos y ley en el Perú · 9 de enero de 2027</span><span lang="en">Forum: AI, risks and law in Peru · 9 January 2027</span></span>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" type="button" aria-pressed="true">Español</button>
+      <button id="btn-en" type="button" aria-pressed="false">English</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="toc">
+    <b><span lang="es">En esta página</span><span lang="en">On this page</span></b>
+    <nav>
+      <a href="#postula"><span lang="es">Postula</span><span lang="en">Apply</span></a>
+      <a href="#ponentes"><span lang="es">Ponentes</span><span lang="en">Speakers</span></a>
+      <a href="#jornada"><span lang="es">Sobre la jornada</span><span lang="en">About the day</span></a>
+      <a href="#formato"><span lang="es">Cómo funciona</span><span lang="en">How it works</span></a>
+      <a href="#programa"><span lang="es">Programa</span><span lang="en">Programme</span></a>
+      <a href="#despues"><span lang="es">Después del encuentro</span><span lang="en">After the event</span></a>
+      <a href="#practica"><span lang="es">Información práctica</span><span lang="en">Practical information</span></a>
+      <a href="#preguntas"><span lang="es">Preguntas frecuentes</span><span lang="en">Questions and answers</span></a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <h1><span lang="es">¿Está el Perú preparado para la IA avanzada en 2027?</span><span lang="en">Is Peru ready for advanced AI in 2027?</span></h1>
+      <p class="intro"><span lang="es">Un encuentro para tomadores de decisiones sobre los riesgos de la inteligencia artificial avanzada, qué le falta al marco normativo peruano y qué acciones concretas se pueden tomar hoy.</span><span lang="en">A convening for decision-makers on the risks of advanced artificial intelligence, what is missing in Peru's regulatory framework, and what concrete actions can be taken now.</span></p>
+      <dl class="info" id="datos">
+        <div><dt><span lang="es">Fecha</span><span lang="en">Date</span></dt><dd><span lang="es">Sábado 9 de enero de 2027</span><span lang="en">Saturday 9 January 2027</span></dd></div>
+        <div><dt><span lang="es">Hora</span><span lang="en">Time</span></dt><dd>TBC</dd></div>
+        <div><dt><span lang="es">Lugar</span><span lang="en">Venue</span></dt><dd>Lima</dd></div>
+        <div><dt><span lang="es">Idioma</span><span lang="en">Language</span></dt><dd><span lang="es">Español</span><span lang="en">Spanish</span></dd></div>
+      </dl>
+
+      <div class="apply" id="postula">
+        <p class="apply-h"><span lang="es">¿Quieres asistir? Postulaciones próximamente</span><span lang="en">Want to attend? Applications opening soon</span></p>
+        <p><span lang="es">Participación gratuita y por invitación, con aforo para 50 a 70 personas de equipos del Congreso, equipos técnicos de ministerios, medios, abogacía y sociedad civil.</span><span lang="en">Free, invitation-only attendance for 50–70 people from congressional staff, ministry technical teams, the media, the legal sector and civil society.</span></p>
+      </div>
+    </section>
+
+    <section id="ponentes">
+      <h2><span lang="es">Ponentes</span><span lang="en">Speakers</span></h2>
+      <ul class="spk">
+        <li><h3><span lang="es">Legislación y política pública</span><span lang="en">Legislation and public policy</span></h3><div><p><span lang="es">Congresista que trabaja en regulación tecnológica.</span><span lang="en">Member of Congress working on technology regulation.</span></p><p class="role"><span lang="es">Panel</span><span lang="en">Panel</span></p></div></li>
+        <li><h3><span lang="es">Derecho y justicia</span><span lang="en">Law and justice</span></h3><div><p><span lang="es">Especialista que ha escrito sobre el uso de herramientas de IA en el sistema de justicia.</span><span lang="en">Specialist who has written on the use of AI tools in the justice system.</span></p><p class="role"><span lang="es">Caso real · Panel</span><span lang="en">Real case · Panel</span></p></div></li>
+        <li><h3><span lang="es">Investigación técnica en IA</span><span lang="en">Technical AI research</span></h3><div><p class="tbc">TBC</p><p class="role"><span lang="es">Charla: los riesgos de la IA avanzada · Panel</span><span lang="en">Talk: the risks of advanced AI · Panel</span></p></div></li>
+        <li><h3><span lang="es">Periodismo</span><span lang="en">Journalism</span></h3><div><p class="tbc">TBC</p><p class="role"><span lang="es">Moderación del panel</span><span lang="en">Panel moderation</span></p></div></li>
+      </ul>
+      <p class="note" style="margin-top:14px"><span lang="es">Los nombres y biografías se publicarán próximamente.</span><span lang="en">Names and biographies will be published soon.</span></p>
+    </section>
+
+    <section id="jornada">
+      <h2><span lang="es">Sobre la jornada</span><span lang="en">About the day</span></h2>
+      <p><span lang="es">El Perú tiene una de las primeras regulaciones vinculantes sobre inteligencia artificial en América Latina. El reglamento de la ley se publicó en septiembre de 2025, está en vigor desde enero de 2026, y en septiembre de 2026 venció el primer plazo para los sectores de salud, educación, justicia, seguridad y finanzas. Es el momento de aportar a cómo se implementa.</span><span lang="en">Peru has one of the first binding AI regulations in Latin America. The regulation of its AI law was published in September 2025, has been in force since January 2026, and the first deadline for the health, education, justice, security and finance sectors passed in September 2026. This is the time to give input on how it is implemented.</span></p>
+      <p><span lang="es">Al mismo tiempo, no existe en el país una discusión pública sobre la seguridad de la IA. Como otras normas de la región, la regulación peruana se centra en los daños derivados del despliegue y no aborda la pérdida de control de sistemas avanzados.</span><span lang="en">At the same time, there is no public discussion of AI safety in the country. Like other laws in the region, Peru's regulation focuses on harms from deployment and does not address loss of control of advanced systems.</span></p>
+      <p><span lang="es">La jornada parte de un caso real de uso de IA generativa en el sistema judicial peruano que podría afectar derechos de las personas, y desde ahí abre la conversación a dos áreas de riesgo:</span><span lang="en">The day starts from a real case of generative AI use in the Peruvian judiciary that could affect people's rights, and from there opens the discussion to two risk areas:</span></p>
+      <ol class="angles">
+        <li><strong><span lang="es">Mal uso y despliegue dañino.</span><span lang="en">Misuse and harmful deployment.</span></strong> <span lang="es">Ciberataques, bioataques y herramientas de IA que ponen en riesgo los derechos humanos en servicios críticos.</span><span lang="en">Cyberattacks, bioattacks and AI tools that put human rights at risk in critical services.</span></li>
+        <li><strong><span lang="es">Pérdida de control.</span><span lang="en">Loss of control.</span></strong> <span lang="es">Sistemas avanzados que actúan de formas que no se pueden supervisar ni corregir, en un contexto de plazos de desarrollo cada vez más cortos.</span><span lang="en">Advanced systems acting in ways that cannot be overseen or corrected, as development timelines grow shorter.</span></li>
+      </ol>
+    </section>
+
+    <section id="formato">
+      <h2><span lang="es">Cómo funciona</span><span lang="en">How it works</span></h2>
+      <p><span lang="es">El encuentro se desarrolla en una sola sala, en tres horas. Las presentaciones iniciales dan un punto de partida común; el panel y el diálogo abierto se centran en qué le falta a la normativa y qué pueden hacer los participantes desde sus instituciones.</span><span lang="en">The convening takes place in a single room over three hours. Opening presentations give a common starting point; the panel and open discussion focus on what the regulation is missing and what participants can do from their institutions.</span></p>
+      <div class="box"><span lang="es">Las presentaciones son públicas. El diálogo abierto se rige por la regla de Chatham House: se puede usar la información, pero sin atribuirla a quien la dijo.</span><span lang="en">Presentations are on the record. The open discussion is held under the Chatham House Rule: information may be used, but not attributed to the speaker.</span></div>
+    </section>
+
+    <section id="programa">
+      <h2><span lang="es">Programa preliminar</span><span lang="en">Preliminary programme</span></h2>
+      <ol class="prog" id="prog"></ol>
+    </section>
+
+    <section id="despues">
+      <h2><span lang="es">Después del encuentro</span><span lang="en">After the event</span></h2>
+      <p><span lang="es">El encuentro es el primer paso de un proceso más largo.</span><span lang="en">The convening is the first step of a longer process.</span></p>
+      <ul>
+        <li><span lang="es">Los periodistas presentes llevan la discusión a los medios.</span><span lang="en">Journalists in the room take the discussion to the media.</span></li>
+        <li><span lang="es">Quienes quieran seguir trabajando en el tema pueden sumarse a nuestra comunidad de trabajo.</span><span lang="en">Those who want to keep working on this can join our working community.</span></li>
+        <li><span lang="es">Briefings y un boletín para tomadores de decisiones (en desarrollo).</span><span lang="en">Briefings and a newsletter for decision-makers (in development).</span></li>
+        <li><span lang="es">Formación para profesionales que quieran dedicarse a la seguridad de la IA (en desarrollo).</span><span lang="en">Training for professionals who want to move into AI safety work (in development).</span></li>
+      </ul>
+    </section>
+
+    <section id="practica">
+      <h2><span lang="es">Información práctica</span><span lang="en">Practical information</span></h2>
+      <h3><span lang="es">Asistencia</span><span lang="en">Attending</span></h3>
+      <p><span lang="es">La participación es gratuita y por invitación. Las postulaciones se abrirán próximamente en esta página.</span><span lang="en">Attendance is free and by invitation. Applications will open soon on this page.</span></p>
+      <h3><span lang="es">Sede</span><span lang="en">Venue</span></h3>
+      <p><span lang="es">Lima. La dirección se enviará a las personas confirmadas.</span><span lang="en">Lima. The address will be sent to confirmed attendees.</span></p>
+      <h3><span lang="es">Contacto</span><span lang="en">Contact</span></h3>
+      <p>TBC</p>
+    </section>
+
+    <section id="preguntas">
+      <h2><span lang="es">Preguntas frecuentes</span><span lang="en">Questions and answers</span></h2>
+      <details><summary><span lang="es">¿Tiene costo?</span><span lang="en">Is there a fee?</span></summary><p><span lang="es">No. La participación es gratuita.</span><span lang="en">No. Attendance is free.</span></p></details>
+      <details><summary><span lang="es">¿Puedo asistir sin invitación?</span><span lang="en">Can I attend without an invitation?</span></summary><p><span lang="es">El aforo es limitado. Podrás postular cuando se abran las postulaciones; daremos prioridad a quienes trabajan en la formulación o aplicación de políticas públicas.</span><span lang="en">Places are limited. You can apply once applications open; priority goes to people who shape or apply public policy.</span></p></details>
+      <details><summary><span lang="es">¿Se necesita conocimiento técnico?</span><span lang="en">Do I need technical knowledge?</span></summary><p><span lang="es">No. Las presentaciones están pensadas para tomadores de decisiones sin formación técnica.</span><span lang="en">No. The presentations are designed for decision-makers without a technical background.</span></p></details>
+      <details><summary><span lang="es">¿Se puede citar lo que se diga?</span><span lang="en">Can what is said be quoted?</span></summary><p><span lang="es">Las presentaciones, sí. El diálogo abierto se rige por la regla de Chatham House.</span><span lang="en">The presentations, yes. The open discussion is held under the Chatham House Rule.</span></p></details>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="in">
+    <span>Lima, Perú</span>
+    <span><span lang="es">Foro: IA, riesgos y ley en el Perú · 9 de enero de 2027</span><span lang="en">Forum: AI, risks and law in Peru · 9 January 2027</span></span>
+  </div>
+</footer>
+
+<script>
+{
+  const B = (es, en) => `<span lang="es">${es}</span><span lang="en">${en}</span>`;
+  const fmtPub = B('Público','On the record'), fmtCH = B('Regla de Chatham House','Chatham House Rule');
+  const prog = [
+    {t:'9:00 – 9:15', h:B('Apertura y contexto','Opening and context'), f:fmtPub,
+      s:B('Qué traerá la IA en 2027 y por qué importa para el Perú.','What AI will bring in 2027 and why it matters for Peru.'),
+},
+    {t:'9:15 – 9:45', h:B('Caso real: IA generativa en el sistema judicial','Real case: generative AI in the justice system'), f:fmtPub,
+      s:B('Un caso concreto que muestra que los riesgos de la IA ya están en servicios públicos de los que somos responsables.','A concrete case showing that AI risks are already present in public services we are responsible for.'),
+      q:[B('¿Qué decisiones se tomaron con apoyo de IA y quién respondía por ellas?','Which decisions were made with AI support, and who was accountable?'),
+         B('¿Qué derechos pueden verse afectados?','Which rights could be affected?'),
+         B('¿Qué exige hoy la normativa y qué no?','What does current regulation require, and what not?')]},
+    {t:'9:45 – 10:20', h:B('Los riesgos de la IA avanzada','The risks of advanced AI'), f:fmtPub,
+      s:B('Qué capacidades se esperan en los próximos años, del mal uso a la pérdida de control.','What capabilities are expected in the coming years, from misuse to loss of control.'),
+      q:[B('¿Qué tan rápido avanzan estos sistemas?','How fast are these systems advancing?'),
+         B('¿Qué significa perder el control de un sistema de IA?','What does losing control of an AI system mean?'),
+         B('¿Qué riesgos son relevantes para un país como el Perú?','Which risks matter for a country like Peru?')]},
+    {t:'10:35 – 11:15', h:B('Panel: ¿qué le falta a nuestra ley de IA?','Panel: what is missing in our AI law?'), f:fmtPub,
+      s:B('Vacíos del marco actual y cómo podría actualizarse la ley y su aplicación.','Gaps in the current framework and how the law and its enforcement could be updated.'),
+      q:[B('¿Por qué la norma no contempla la pérdida de control?','Why does the law not cover loss of control?'),
+         B('¿Quién supervisa el uso de IA en servicios críticos?','Who oversees AI use in critical services?'),
+         B('¿Qué podría cambiar en el próximo año?','What could change in the next year?')]},
+    {t:'11:15 – 11:50', h:B('Diálogo abierto: acciones concretas','Open discussion: concrete actions'), f:fmtCH,
+      s:B('Qué pueden hacer hoy los participantes desde sus instituciones.','What participants can do now from their institutions.')},
+    {t:'11:50 – 12:00', h:B('Cierre y próximos pasos','Closing and next steps'), f:fmtPub,
+}
+  ];
+  document.getElementById('prog').innerHTML = prog.map(p =>
+    `<li class="${p.minor?'minor':''}"><div><h3>${p.h}</h3>${p.f?`<span class="fmt">${p.f}</span>`:''}${p.s?`<p>${p.s}</p>`:''}${p.w?`<p class="who"><strong>${B('Ponentes:','Speakers:')}</strong> ${p.w}</p>`:''}${p.q?`<h4>${B('Preguntas clave','Key questions')}</h4><ul>${p.q.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></li>`).join('');
+
+  const es = document.getElementById('btn-es'), en = document.getElementById('btn-en');
+  const set = l => {
+    document.documentElement.lang = l;
+    es.setAttribute('aria-pressed', l === 'es');
+    en.setAttribute('aria-pressed', l === 'en');
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  };
+  es.addEventListener('click', () => set('es'));
+  en.addEventListener('click', () => set('en'));
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (saved === 'en' || saved === 'es') set(saved);
+}
+</script>
+</body>
+</html>
