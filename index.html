@@ -60,13 +60,12 @@ dl.info dd{margin:0;font-weight:500}
 .apply-h{font:600 clamp(22px,2.6vw,26px)/1.25 "Source Serif 4",Georgia,serif;margin-bottom:8px}
 .apply p:not(.apply-h){color:var(--mute)}
 .note{font-size:15px;color:var(--mute)}
-.spk{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-.spk li{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line);margin:0}
-.spk h3{font:600 17px/1.35 Inter,sans-serif;color:var(--ink)}
-.spk p{margin:0;font-size:16px}
-.spk .role{margin-top:4px;color:var(--mute);font-size:15px}
-.spk .tbc{color:var(--mute)}
-@media (max-width:640px){.spk li{grid-template-columns:1fr}}
+.spk{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.spk li{margin:0;padding:18px 0 20px;border-top:2px solid var(--ink)}
+.spk h3{font:600 13px/1.3 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+.spk p{margin:0;font-size:17px;line-height:1.5;color:var(--ink)}
+.spk .tbc{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--mute);border:1px solid var(--line);padding:1px 7px}
+@media (max-width:640px){.spk{grid-template-columns:1fr}}
 ol.angles{padding-left:22px}ol.angles li{margin-bottom:10px}
 .prog{list-style:none;padding:0;margin:0}
 .prog>li{display:block;padding:18px 0;border-bottom:1px solid var(--line);margin:0}
@@ -130,10 +129,10 @@ footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:fle
     <section id="ponentes">
       <h2><span lang="es">Ponentes</span><span lang="en">Speakers</span></h2>
       <ul class="spk">
-        <li><h3><span lang="es">Legislación y política pública</span><span lang="en">Legislation and public policy</span></h3><div><p><span lang="es">Congresista que trabaja en regulación tecnológica.</span><span lang="en">Member of Congress working on technology regulation.</span></p><p class="role"><span lang="es">Panel</span><span lang="en">Panel</span></p></div></li>
-        <li><h3><span lang="es">Derecho y justicia</span><span lang="en">Law and justice</span></h3><div><p><span lang="es">Especialista que ha escrito sobre el uso de herramientas de IA en el sistema de justicia.</span><span lang="en">Specialist who has written on the use of AI tools in the justice system.</span></p><p class="role"><span lang="es">Caso real · Panel</span><span lang="en">Real case · Panel</span></p></div></li>
-        <li><h3><span lang="es">Investigación técnica en IA</span><span lang="en">Technical AI research</span></h3><div><p class="tbc">TBC</p><p class="role"><span lang="es">Charla: los riesgos de la IA avanzada · Panel</span><span lang="en">Talk: the risks of advanced AI · Panel</span></p></div></li>
-        <li><h3><span lang="es">Periodismo</span><span lang="en">Journalism</span></h3><div><p class="tbc">TBC</p><p class="role"><span lang="es">Moderación del panel</span><span lang="en">Panel moderation</span></p></div></li>
+        <li><h3><span lang="es">Legislación y política pública</span><span lang="en">Legislation and public policy</span></h3><p><span lang="es">Congresista que trabaja en regulación tecnológica.</span><span lang="en">Member of Congress working on technology regulation.</span></p></li>
+        <li><h3><span lang="es">Derecho y justicia</span><span lang="en">Law and justice</span></h3><p><span lang="es">Especialista que ha escrito sobre el uso de herramientas de IA en el sistema de justicia.</span><span lang="en">Specialist who has written on the use of AI tools in the justice system.</span></p></li>
+        <li><h3><span lang="es">Investigación técnica en IA</span><span lang="en">Technical AI research</span></h3><p><span lang="es">Especialista en los riesgos de los sistemas de IA avanzados.</span><span lang="en">Specialist in the risks of advanced AI systems.</span></p><span class="tbc">TBC</span></li>
+        <li><h3><span lang="es">Periodismo</span><span lang="en">Journalism</span></h3><p><span lang="es">Periodista a cargo de la moderación del panel.</span><span lang="en">Journalist moderating the panel.</span></p><span class="tbc">TBC</span></li>
       </ul>
       <p class="note" style="margin-top:14px"><span lang="es">Los nombres y biografías se publicarán próximamente.</span><span lang="en">Names and biographies will be published soon.</span></p>
     </section>
