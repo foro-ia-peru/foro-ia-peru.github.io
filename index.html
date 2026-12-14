@@ -26,7 +26,10 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:4px}
 .top{border-top:6px solid var(--red);border-bottom:1px solid var(--line)}
 .top .in{max-width:1120px;margin:0 auto;padding:14px max(4vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px}
 .org{font-weight:600;font-size:15px;letter-spacing:.01em}
-.lang{display:flex;gap:4px}
+.org{min-width:0}
+.lang{display:flex;gap:4px;flex-shrink:0}
+.lang .s{display:none}
+@media(max-width:480px){.org{font-size:14px}.lang .l{display:none}.lang .s{display:inline}.lang button{padding:8px 10px;min-width:44px}}
 .lang button{font:600 14px Inter,sans-serif;background:none;border:1px solid var(--line);color:var(--ink);padding:8px 12px;min-height:40px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 .page{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px) 64px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px}
@@ -76,7 +79,11 @@ ol.angles{padding-left:22px}ol.angles li{margin-bottom:10px}
 @media(max-width:560px){.prog>li{grid-template-columns:1fr;gap:4px}}
 .box{background:var(--tint);border-left:4px solid var(--red);padding:16px 20px;margin:8px 0 14px}
 details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{cursor:pointer;font-weight:600;list-style-position:outside}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;gap:12px;align-items:baseline;min-height:24px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";flex:0 0 14px;color:var(--red);font-weight:600;font-size:18px;line-height:1}
+details[open] summary::before{content:"\2212"}
+details p{padding-left:26px}
 details p{margin:10px 0 0;color:var(--mute)}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
@@ -88,8 +95,8 @@ footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:fle
   <div class="in">
     <span class="org"><span lang="es">Foro: IA, riesgos y ley en el Perú · 9 de enero de 2027</span><span lang="en">Forum: AI, risks and law in Peru · 9 January 2027</span></span>
     <div class="lang" role="group" aria-label="Idioma / Language">
-      <button id="btn-es" type="button" aria-pressed="true">Español</button>
-      <button id="btn-en" type="button" aria-pressed="false">English</button>
+      <button id="btn-es" type="button" aria-pressed="true" aria-label="Español"><span class="l">Español</span><span class="s">ES</span></button>
+      <button id="btn-en" type="button" aria-pressed="false" aria-label="English"><span class="l">English</span><span class="s">EN</span></button>
     </div>
   </div>
 </header>
