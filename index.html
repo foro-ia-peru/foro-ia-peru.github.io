@@ -32,14 +32,8 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:4px}
 @media(max-width:480px){.org{font-size:14px}.lang .l{display:none}.lang .s{display:inline}.lang button{padding:8px 10px;min-width:44px}}
 .lang button{font:600 14px Inter,sans-serif;background:none;border:1px solid var(--line);color:var(--ink);padding:8px 12px;min-height:40px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
-.page{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px) 64px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px}
-@media(max-width:900px){.page{grid-template-columns:1fr;gap:0}}
-.toc{position:sticky;top:24px;align-self:start;padding-top:40px;font-size:15px}
-.toc b{display:block;margin-bottom:10px;font-size:14px;color:var(--mute);font-weight:600}
-.toc a{display:block;color:var(--ink);text-decoration:none;padding:6px 0 6px 12px;border-left:2px solid var(--line)}
-.toc a:hover{border-left-color:var(--red);color:var(--red)}
-@media(max-width:900px){.toc{position:static;padding-top:24px}.toc nav{display:flex;flex-wrap:wrap;gap:4px 16px}.toc a{border:0;padding:6px 0}}
-main{max-width:760px}
+.page{max-width:800px;margin:0 auto;padding:0 24px 72px}
+main{max-width:none}
 .hero{padding-top:40px}
 .kicker{font-size:15px;font-weight:600;color:var(--red);margin-bottom:14px}
 h1{font-size:clamp(34px,4.6vw,48px);margin-bottom:18px}
@@ -102,20 +96,6 @@ footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:fle
 </header>
 
 <div class="page">
-  <aside class="toc">
-    <b><span lang="es">En esta página</span><span lang="en">On this page</span></b>
-    <nav>
-      <a href="#postula"><span lang="es">Postula</span><span lang="en">Apply</span></a>
-      <a href="#ponentes"><span lang="es">Ponentes</span><span lang="en">Speakers</span></a>
-      <a href="#jornada"><span lang="es">Sobre la jornada</span><span lang="en">About the day</span></a>
-      <a href="#formato"><span lang="es">Cómo funciona</span><span lang="en">How it works</span></a>
-      <a href="#programa"><span lang="es">Programa</span><span lang="en">Programme</span></a>
-      <a href="#despues"><span lang="es">Después del encuentro</span><span lang="en">After the event</span></a>
-      <a href="#practica"><span lang="es">Información práctica</span><span lang="en">Practical information</span></a>
-      <a href="#preguntas"><span lang="es">Preguntas frecuentes</span><span lang="en">Questions and answers</span></a>
-    </nav>
-  </aside>
-
   <main>
     <section class="hero">
       <h1><span lang="es">¿Está el Perú preparado para la IA avanzada en 2027?</span><span lang="en">Is Peru ready for advanced AI in 2027?</span></h1>
