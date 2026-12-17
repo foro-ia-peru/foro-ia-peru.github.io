@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foro IA, riesgos y ley</title>
-<meta name="claude:search" content="Institutional event page for an invitation-only convening in Lima on whether Peru is ready for advanced AI in 2027. Lists key facts, speaker roles, a timed programme with key questions per session, practical information and FAQ. White and red, single column, in Spanish with an English toggle. Also a policy conference page or event microsite.">
+<title>Foro de Riesgos de IA — IA, riesgos y ley en el Perú</title>
+<meta name="claude:search" content="Site of AI Risk Forum (Foro de Riesgos de IA), a global initiative on the risks of advanced AI; its first forum is an invitation-only convening in Lima on whether Peru is ready for advanced AI in 2027. Lists key facts, speaker roles, a timed programme with key questions per session, practical information and FAQ. Warm off-white and red, full-width single column, in Spanish with an English toggle. Also a policy conference page or event microsite.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -25,8 +25,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:4px}
 .top{border-top:6px solid var(--red);border-bottom:1px solid var(--line)}
 .top .in{max-width:1120px;margin:0 auto;padding:14px max(4vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px}
-.org{font-weight:600;font-size:15px;letter-spacing:.01em}
-.org{min-width:0}
+.brand{min-width:0}
+.org{font-weight:600;font-size:15px;letter-spacing:.01em;display:block}
+.tag{display:block;font-size:12.5px;font-weight:400;color:var(--mute);line-height:1.35;margin-top:2px}
+@media(max-width:600px){.tag{display:none}}
 .lang{display:flex;gap:4px;flex-shrink:0}
 .lang .s{display:none}
 @media(max-width:480px){.org{font-size:14px}.lang .l{display:none}.lang .s{display:inline}.lang button{padding:8px 10px;min-width:44px}}
@@ -87,7 +89,10 @@ footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:fle
 
 <header class="top">
   <div class="in">
-    <span class="org"><span lang="es">Foro: IA, riesgos y ley en el Perú · 9 de enero de 2027</span><span lang="en">Forum: AI, risks and law in Peru · 9 January 2027</span></span>
+    <div class="brand">
+      <span class="org"><span lang="es">Foro de Riesgos de IA</span><span lang="en">AI Risk Forum</span></span>
+      <span class="tag"><span lang="es">Reunimos a tomadores de decisiones frente a los riesgos de la IA avanzada — empezando por América Latina.</span><span lang="en">Bringing decision-makers together on the risks of advanced AI — starting in Latin America.</span></span>
+    </div>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <button id="btn-es" type="button" aria-pressed="true" aria-label="Español"><span class="l">Español</span><span class="s">ES</span></button>
       <button id="btn-en" type="button" aria-pressed="false" aria-label="English"><span class="l">English</span><span class="s">EN</span></button>
@@ -98,6 +103,7 @@ footer .in{max-width:1120px;margin:0 auto;padding:22px max(4vw,16px);display:fle
 <div class="page">
   <main>
     <section class="hero">
+      <p class="kicker"><span lang="es">Nuestro primer foro · Lima, enero de 2027</span><span lang="en">Our first forum · Lima, January 2027</span></p>
       <h1><span lang="es">¿Está el Perú preparado para la IA avanzada en 2027?</span><span lang="en">Is Peru ready for advanced AI in 2027?</span></h1>
       <p class="intro"><span lang="es">Un encuentro para tomadores de decisiones sobre los riesgos de la inteligencia artificial avanzada, qué le falta al marco normativo peruano y qué acciones concretas se pueden tomar hoy.</span><span lang="en">A convening for decision-makers on the risks of advanced artificial intelligence, what is missing in Peru's regulatory framework, and what concrete actions can be taken now.</span></p>
       <dl class="info" id="datos">
