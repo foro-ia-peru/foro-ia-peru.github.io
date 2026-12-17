@@ -236,7 +236,7 @@ footer .org{color:var(--cream);font-size:15px}
       </div>
       <div class="dc-bottom">
         <ul class="dc-meta">
-          <li><span lang="es">9:00 – 12:00 · Tres horas</span><span lang="en">9:00 – 12:00 · Three hours</span></li>
+          <li><span lang="es">10:00 – 13:00 · Tres horas</span><span lang="en">10:00 – 13:00 · Three hours</span></li>
           <li><span lang="es">Lima, Perú</span><span lang="en">Lima, Peru</span></li>
           <li><span lang="es">En español</span><span lang="en">In Spanish</span></li>
         </ul>
@@ -322,7 +322,7 @@ footer .org{color:var(--cream);font-size:15px}
       <div class="tile">
         <span class="n">02</span>
         <strong><span lang="es">Tres horas</span><span lang="en">Three hours</span></strong>
-        <p><span lang="es">De 9:00 a 12:00: presentaciones, un panel y diálogo abierto.</span><span lang="en">From 9:00 to 12:00 — presentations, a panel and open discussion.</span></p>
+        <p><span lang="es">De 10:00 a 13:00: presentaciones, un panel y diálogo abierto.</span><span lang="en">From 10:00 to 13:00 — presentations, a panel and open discussion.</span></p>
       </div>
       <div class="tile">
         <span class="n">03</span>
@@ -419,27 +419,27 @@ footer .org{color:var(--cream);font-size:15px}
   const B = (es, en) => `<span lang="es">${es}</span><span lang="en">${en}</span>`;
   const fmtPub = B('Público','On the record'), fmtCH = B('Regla de Chatham House','Chatham House Rule');
   const prog = [
-    {t:'9:00 – 9:15', h:B('Apertura y contexto','Opening and context'), f:fmtPub,
+    {t:'10:00 – 10:15', h:B('Apertura y contexto','Opening and context'), f:fmtPub,
       s:B('Qué traerá la IA en 2027 y por qué importa para el Perú.','What AI will bring in 2027 and why it matters for Peru.'),
 },
-    {t:'9:15 – 9:45', h:B('Caso real: IA generativa en el sistema judicial','Real case: generative AI in the justice system'), f:fmtPub,
+    {t:'10:15 – 10:45', h:B('Caso real: IA generativa en el sistema judicial','Real case: generative AI in the justice system'), f:fmtPub,
       s:B('Un caso concreto que muestra que los riesgos de la IA ya están en servicios públicos de los que somos responsables.','A concrete case showing that AI risks are already present in public services we are responsible for.'),
       q:[B('¿Qué decisiones se tomaron con apoyo de IA y quién respondía por ellas?','Which decisions were made with AI support, and who was accountable?'),
          B('¿Qué derechos pueden verse afectados?','Which rights could be affected?'),
          B('¿Qué exige hoy la normativa y qué no?','What does current regulation require, and what not?')]},
-    {t:'9:45 – 10:20', h:B('Los riesgos de la IA avanzada','The risks of advanced AI'), f:fmtPub,
+    {t:'10:45 – 11:20', h:B('Los riesgos de la IA avanzada','The risks of advanced AI'), f:fmtPub,
       s:B('Qué capacidades se esperan en los próximos años, del mal uso a la pérdida de control.','What capabilities are expected in the coming years, from misuse to loss of control.'),
       q:[B('¿Qué tan rápido avanzan estos sistemas?','How fast are these systems advancing?'),
          B('¿Qué significa perder el control de un sistema de IA?','What does losing control of an AI system mean?'),
          B('¿Qué riesgos son relevantes para un país como el Perú?','Which risks matter for a country like Peru?')]},
-    {t:'10:35 – 11:15', h:B('Panel: ¿qué le falta a nuestra ley de IA?','Panel: what is missing in our AI law?'), f:fmtPub,
+    {t:'11:35 – 12:15', h:B('Panel: ¿qué le falta a nuestra ley de IA?','Panel: what is missing in our AI law?'), f:fmtPub,
       s:B('Vacíos del marco actual y cómo podría actualizarse la ley y su aplicación.','Gaps in the current framework and how the law and its enforcement could be updated.'),
       q:[B('¿Por qué la norma no contempla la pérdida de control?','Why does the law not cover loss of control?'),
          B('¿Quién supervisa el uso de IA en servicios críticos?','Who oversees AI use in critical services?'),
          B('¿Qué podría cambiar en el próximo año?','What could change in the next year?')]},
-    {t:'11:15 – 11:50', h:B('Diálogo abierto: acciones concretas','Open discussion: concrete actions'), f:fmtCH,
+    {t:'12:15 – 12:50', h:B('Diálogo abierto: acciones concretas','Open discussion: concrete actions'), f:fmtCH,
       s:B('Qué pueden hacer hoy los participantes desde sus instituciones.','What participants can do now from their institutions.')},
-    {t:'11:50 – 12:00', h:B('Cierre y próximos pasos','Closing and next steps'), f:fmtPub,
+    {t:'12:50 – 13:00', h:B('Cierre y próximos pasos','Closing and next steps'), f:fmtPub,
 }
   ];
   document.getElementById('prog').innerHTML = prog.map(p =>
