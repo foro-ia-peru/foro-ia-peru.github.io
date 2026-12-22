@@ -45,7 +45,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .hero .links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-bottom:clamp(40px,5vw,64px)}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;font:600 15px Inter,sans-serif;text-decoration:none;background:#f7efe3;color:#420c18;border-radius:2px}
 .btn:hover{background:#fff}
-.hero .links a:not(.btn){font-weight:600;color:#f7efe3}
+.hero .links a:not(.btn){font-weight:600;color:#f7efe3;padding:12px 0}
 .details{display:grid;grid-template-columns:repeat(4,1fr);margin:0;border-top:1px solid rgba(247,239,227,.45)}
 .details div{padding:18px 20px 4px;border-left:1px solid rgba(247,239,227,.2)}
 .details div:first-child{border-left:0;padding-left:0}
@@ -64,6 +64,9 @@ section.sec:first-of-type{border-top:0}
 .risks{list-style:none;padding:0;margin:22px 0 0;max-width:66ch}
 .risks li{border-left:3px solid var(--red);padding:2px 0 2px 18px;margin:0 0 18px}
 .risks strong{font-weight:600}
+.more{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:10px;padding:0 20px;border:1.5px solid var(--red);border-radius:2px;font-weight:600;text-decoration:none}
+.more::after{content:"→"}
+.more:hover{background:var(--red);color:#fff}
 
 /* programme */
 .prog{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink)}
@@ -105,6 +108,7 @@ section.sec:first-of-type{border-top:0}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:24px;padding-bottom:28px}
 footer .org{font-size:15px;color:var(--ink)}
+footer a{color:var(--mute);display:inline-block;padding:10px 0}
 </style>
 </head>
 <body>
@@ -141,13 +145,13 @@ footer .org{font-size:15px;color:var(--ink)}
 <section class="sec" id="foro">
   <div class="wrap about">
     <h2><span lang="es">Sobre el foro</span><span lang="en">About the forum</span></h2>
-    <p><span lang="es">El Perú tiene una de las primeras regulaciones vinculantes sobre inteligencia artificial en América Latina. El reglamento de la ley se publicó en septiembre de 2025 y está en vigor desde enero de 2026. En septiembre de 2026 venció el primer plazo de adecuación para los sectores de salud, educación, justicia, seguridad y finanzas, y la implementación sigue en curso.</span><span lang="en">Peru has one of the first binding AI regulations in Latin America. The implementing regulations for its AI law were published in September 2025 and took effect in January 2026. The first compliance deadline for the health, education, justice, security and finance sectors passed in September 2026, and implementation is still under way.</span></p>
-    <p><span lang="es">Sin embargo, en el país todavía no hay una discusión pública sobre la seguridad de la IA. Como otras normas de la región, la peruana se centra en los daños derivados del uso de la IA y no aborda la pérdida de control de sistemas avanzados.</span><span lang="en">Yet there is still no public discussion of AI safety in the country. Like other laws in the region, Peru's focuses on harms from the use of AI and does not address loss of control of advanced systems.</span></p>
+    <p><span lang="es">El Perú es uno de los primeros países de América Latina con reglas vinculantes sobre inteligencia artificial, en vigor desde enero de 2026. Pero, como otras normas de la región, la peruana se centra en los daños derivados del uso de la IA y no aborda la pérdida de control de sistemas avanzados. En el país todavía no hay una discusión pública sobre el tema.</span><span lang="en">Peru is one of the first countries in Latin America with binding AI rules, in force since January 2026. But like other laws in the region, Peru's focuses on harms from the use of AI and does not address loss of control of advanced systems. There is still no public discussion of this in the country.</span></p>
     <p><span lang="es">El foro parte de un caso de uso de IA generativa en el Poder Judicial peruano que podría afectar derechos de las personas y, a partir de él, aborda dos tipos de riesgo:</span><span lang="en">We start from a case in the Peruvian judiciary where generative AI was used in ways that could affect people's rights, and then look at two kinds of risk:</span></p>
     <ul class="risks">
       <li><strong><span lang="es">Mal uso de la IA.</span><span lang="en">Misuse of AI.</span></strong> <span lang="es">Ciberataques, bioataques y herramientas de IA que ponen en riesgo derechos en servicios críticos.</span><span lang="en">Cyberattacks, bioattacks and AI tools that put people's rights at risk in critical services.</span></li>
       <li><strong><span lang="es">Pérdida de control.</span><span lang="en">Loss of control.</span></strong> <span lang="es">Sistemas avanzados que actúan de formas que no se pueden supervisar ni corregir, en un contexto de plazos de desarrollo cada vez más cortos.</span><span lang="en">Advanced systems acting in ways that cannot be overseen or corrected, as development timelines grow shorter.</span></li>
     </ul>
+    <a class="more" href="/contexto/"><span lang="es">Leer más sobre el contexto</span><span lang="en">Read more background</span></a>
   </div>
 </section>
 
@@ -188,11 +192,10 @@ footer .org{font-size:15px;color:var(--ink)}
     <div>
       <h2><span lang="es">Asistencia</span><span lang="en">Attending</span></h2>
       <p><span lang="es">La participación es gratuita y por invitación, con capacidad para 50 a 70 personas.</span><span lang="en">Attendance is free and by invitation, with room for 50 to 70 people.</span></p>
-      <p><span lang="es">El foro está dirigido a equipos del Congreso, equipos técnicos de ministerios, periodistas, el sector legal y la sociedad civil. Daremos prioridad a quienes trabajan en la formulación o aplicación de políticas públicas. No se necesita formación técnica.</span><span lang="en">The forum is for Congress staff, ministry technical teams, journalists, the legal sector and civil society. Priority goes to people who shape or apply public policy. No technical background is needed.</span></p>
+      <p><span lang="es">Está dirigido a equipos del Congreso, equipos técnicos de ministerios, periodistas, el sector legal y la sociedad civil, con prioridad para quienes formulan o aplican políticas públicas. No se necesita formación técnica.</span><span lang="en">It is for Congress staff, ministry technical teams, journalists, the legal sector and civil society, with priority for people who shape or apply public policy. No technical background is needed.</span></p>
     </div>
     <dl>
       <div><dt><span lang="es">Postulaciones</span><span lang="en">Applications</span></dt><dd><a href="/postula/"><span lang="es">Postula aquí</span><span lang="en">Apply here</span></a></dd></div>
-      <div><dt><span lang="es">Costo</span><span lang="en">Fee</span></dt><dd><span lang="es">Gratuito</span><span lang="en">Free</span></dd></div>
       <div><dt><span lang="es">Sede</span><span lang="en">Venue</span></dt><dd><span lang="es">Lima. La dirección se enviará a las personas confirmadas.</span><span lang="en">Lima. The address will be sent to confirmed attendees.</span></dd></div>
     </dl>
   </div>
@@ -202,7 +205,7 @@ footer .org{font-size:15px;color:var(--ink)}
 <footer>
   <div class="wrap">
     <span class="org"><span lang="es">Foro de Riesgos de IA</span><span lang="en">AI Risk Forum</span></span>
-    <span><span lang="es">Lima, 9 de enero de 2027</span><span lang="en">Lima, 9 January 2027</span></span>
+    <span><a href="/contexto/"><span lang="es">Contexto</span><span lang="en">Background</span></a> · <a href="/postula/"><span lang="es">Postula</span><span lang="en">Apply</span></a> · <span lang="es">Lima, 9 de enero de 2027</span><span lang="en">Lima, 9 January 2027</span></span>
   </div>
 </footer>
 
