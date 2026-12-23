@@ -98,11 +98,15 @@ section.sec:first-of-type{border-top:0}
 
 /* attend */
 .attend{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.apply{background:#f6f1ea;border-top:3px solid var(--red);padding:clamp(22px,3vw,32px)}
+.apply h3{margin:0 0 8px;font-size:22px}
+.apply p{margin:0 0 18px}
+.apply .go{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 26px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border-radius:2px}
+.apply .go::after{content:"→"}
+.apply .go:hover{background:#7d1411}
+.apply .where{margin:20px 0 0;padding-top:16px;border-top:1px solid #e0d6c9;font-size:15px;color:var(--mute)}
+.apply .where b{color:var(--ink);font-weight:600}
 .attend p{max-width:60ch}
-.attend dl{margin:0;border-top:1px solid var(--ink)}
-.attend dl div{padding:14px 0;border-bottom:1px solid var(--line)}
-.attend dt{font-size:14px;color:var(--mute)}
-.attend dd{margin:2px 0 0}
 @media(max-width:820px){.attend{grid-template-columns:1fr}}
 
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
@@ -186,10 +190,12 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
       <p><span lang="es">Las vacantes son limitadas (de 50 a 70 participantes) y se asignan tras revisar las postulaciones.</span><span lang="en">Places are limited (50–70) and will be allocated on the basis of applications.</span></p>
       <p><span lang="es">El foro está pensado para asesores del Senado y de la Cámara de Diputados, equipos técnicos de ministerios y organismos reguladores, periodistas, abogados y organizaciones de la sociedad civil. Tendrán prioridad quienes diseñan o aplican políticas públicas, dentro o fuera del Estado. No hace falta saber de tecnología.</span><span lang="en">The forum is meant for staff of the Senate and the Chamber of Deputies, technical teams at ministries and regulators, journalists, lawyers and civil-society organisations. Priority will be given to people who work on public policy, in government or outside it. No technical knowledge is needed.</span></p>
     </div>
-    <dl>
-      <div><dt><span lang="es">Postulaciones</span><span lang="en">Applications</span></dt><dd><a href="/postula/"><span lang="es">Postula aquí</span><span lang="en">Apply here</span></a></dd></div>
-      <div><dt><span lang="es">Lugar</span><span lang="en">Venue</span></dt><dd><span lang="es">Lima. Enviaremos la dirección exacta a quienes resulten seleccionados.</span><span lang="en">Lima. We will send the exact address to selected participants.</span></dd></div>
-    </dl>
+    <div class="apply">
+      <h3><span lang="es">¿Quieres participar?</span><span lang="en">Want to take part?</span></h3>
+      <p><span lang="es">Completa el formulario de postulación. Toma unos 5 minutos y te responderemos por correo.</span><span lang="en">Fill in the application form. It takes about 5 minutes and we will reply by email.</span></p>
+      <a class="go" href="/postula/"><span lang="es">Postula</span><span lang="en">Apply</span></a>
+      <p class="where"><span lang="es"><b>Lugar:</b> Lima. Enviaremos la dirección exacta a quienes resulten seleccionados.</span><span lang="en"><b>Venue:</b> Lima. We will send the exact address to selected participants.</span></p>
+    </div>
   </div>
 </section>
 </main>
