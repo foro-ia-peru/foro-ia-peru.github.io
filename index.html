@@ -85,6 +85,10 @@ section.sec:first-of-type{border-top:0}
 
 /* speakers */
 .spk{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px}
+.spk .who,.mod .who{font:700 19px/1.25 "Source Serif 4",Georgia,serif;margin:0 0 6px}
+.mod{margin-top:28px;padding:16px 0 4px;border-top:1px solid var(--ink);max-width:640px}
+.mod h3{font:600 15px/1.35 Inter,sans-serif;color:var(--red);margin:0 0 8px}
+.mod p{margin:0;font-size:16px;line-height:1.5}
 .spk li{margin:0;padding:16px 0 20px;border-top:1px solid var(--ink)}
 .spk h3{font:600 15px/1.35 Inter,sans-serif;color:var(--red);margin:0 0 8px}
 .spk p{margin:0;font-size:16px;line-height:1.5}
@@ -140,7 +144,7 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
     <dl class="details">
       <div><dt><span lang="es">Fecha</span><span lang="en">Date</span></dt><dd><span lang="es">Sábado 9 de enero de 2027</span><span lang="en">Saturday 9 January 2027</span></dd></div>
       <div><dt><span lang="es">Hora</span><span lang="en">Time</span></dt><dd><span lang="es">10:00 a. m. a 1:00 p. m.</span><span lang="en">10:00–13:00 (Lima time, UTC−5)</span></dd></div>
-      <div><dt><span lang="es">Lugar</span><span lang="en">Venue</span></dt><dd>Lima</dd></div>
+      <div><dt><span lang="es">Lugar</span><span lang="en">Venue</span></dt><dd><span lang="es">UTEC, Barranco</span><span lang="en">UTEC, Barranco (Lima)</span></dd></div>
       <div><dt><span lang="es">Ingreso</span><span lang="en">Entry</span></dt><dd><span lang="es">Gratuito, previa postulación</span><span lang="en">Free, by application</span></dd></div>
     </dl>
   </div>
@@ -150,7 +154,7 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
   <div class="wrap about">
     <h2><span lang="es">Presentación</span><span lang="en">About the forum</span></h2>
     <p><span lang="es">Desde el 22 de enero de 2026 rige el reglamento de la Ley N.º 31814, la ley peruana de inteligencia artificial. Pocos países de la región cuentan con una norma así. El reglamento prohíbe algunos usos y pone condiciones a los de riesgo alto, pero ni la ley ni el reglamento dicen nada sobre la pérdida de control de sistemas avanzados, un tema que casi no se ha discutido en el Perú.</span><span lang="en">The implementing regulation of Law No. 31814, Peru's AI law, has been in force since 22 January 2026. Few countries in the region have anything similar. It bans some uses of AI and sets conditions for high-risk ones, but neither the law nor the regulation says anything about loss of control of advanced systems, an issue that has barely been discussed in Peru.</span></p>
-    <p><span lang="es">Empezaremos con un caso del Poder Judicial, donde ya se usa IA generativa para redactar actas de audiencias. De ahí pasaremos a dos riesgos más amplios. El primero es el mal uso: alguien puede usar la IA para un ciberataque, o una herramienta mal usada puede terminar negándole a alguien un servicio público al que tiene derecho. El segundo es la pérdida de control, es decir, que un sistema actúe por su cuenta y no se le pueda detener a tiempo.</span><span lang="en">We will start with a case from Peru's judiciary, where generative AI is already used to draft hearing records, and then turn to two broader risks. The first is misuse: someone could use AI for a cyberattack, or a poorly deployed tool could deny people a public service they are entitled to. The second is loss of control: a system that acts on its own and cannot be stopped in time.</span></p>
+    <p><span lang="es">Empezaremos con un caso del Poder Judicial, donde ya se usa IA generativa para redactar actas de audiencias. De ahí pasaremos a dos riesgos más amplios. El primero es el mal uso: alguien puede usar la IA para un ciberataque, o una entidad pública puede usarla sin el debido control y negarle a alguien un servicio al que tiene derecho. El segundo es la pérdida de control, es decir, que un sistema actúe por su cuenta y no se le pueda detener a tiempo.</span><span lang="en">We will start with a case from Peru's judiciary, where generative AI is already used to draft hearing records, and then turn to two broader risks. The first is misuse: someone could use AI for a cyberattack, or a public agency could use it carelessly and deny someone a service they are entitled to. The second is loss of control: a system that acts on its own and cannot be stopped in time.</span></p>
     <a class="more" href="/contexto/"><span lang="es">Leer más sobre el contexto</span><span lang="en">Read more background</span></a>
   </div>
 </section>
@@ -167,12 +171,12 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
   <div class="wrap">
     <h2><span lang="es">Ponentes</span><span lang="en">Speakers</span></h2>
     <ul class="spk">
-      <li><h3><span lang="es">Legislación y política pública</span><span lang="en">Legislation and public policy</span></h3><p><span lang="es">Parlamentario que impulsa proyectos de ley sobre tecnología.</span><span lang="en">Member of Congress working on technology bills.</span></p></li>
-      <li><h3><span lang="es">Derecho y justicia</span><span lang="en">Law and justice</span></h3><p><span lang="es">Especialista que ha investigado el uso de la IA en el sistema de justicia.</span><span lang="en">Specialist who has researched the use of AI in the justice system.</span></p></li>
-      <li><h3><span lang="es">Investigación técnica en IA</span><span lang="en">Technical AI research</span></h3><p><span lang="es">Research Engineer en Google DeepMind.</span><span lang="en">Research Engineer at Google DeepMind.</span></p></li>
-      <li><h3><span lang="es">Periodismo</span><span lang="en">Journalism</span></h3><p><span lang="es">Periodista que moderará el panel.</span><span lang="en">Journalist who will moderate the panel.</span></p></li>
+      <li><h3><span lang="es">Investigación técnica en IA</span><span lang="en">Technical AI research</span></h3><p class="who">William Berrios</p><p><span lang="es">Ingeniero de investigación en Google DeepMind.</span><span lang="en">Research engineer at Google DeepMind.</span></p></li>
+      <li><h3><span lang="es">Derecho y justicia</span><span lang="en">Law and justice</span></h3><p class="who">Velgika Rafaele Bautista</p><p><span lang="es">Abogada e investigadora de la PUCP. Es autora de un estudio sobre cómo el uso de la IA generativa en los tribunales de América Latina, incluido el Perú, puede debilitar la supervisión humana y la independencia judicial.</span><span lang="en">Lawyer and researcher at the Pontifical Catholic University of Peru (PUCP). She is the author of a study on how the use of generative AI in Latin American courts, including Peru, can weaken human oversight and judicial independence.</span></p></li>
+      <li><h3><span lang="es">Regulación</span><span lang="en">Regulation</span></h3><p class="who">Anaís Zavala Huaisara</p><p><span lang="es">Especialista en regulación de la Secretaría de Gobierno y Transformación Digital de la PCM. Estuvo a cargo de la gestión del reglamento de IA.</span><span lang="en">Regulation specialist at the Secretariat of Government and Digital Transformation, part of the Presidency of the Council of Ministers (PCM). She managed the process behind Peru's AI regulation.</span></p></li>
+      <li><h3><span lang="es">Ética de la IA</span><span lang="en">AI ethics</span></h3><p class="who">Rommel Infante</p><p><span lang="es">Fundador de EmpatIA Lab, que promueve el uso ético de la IA. Participó en la elaboración del reglamento y es miembro del grupo de expertos de la OCDE sobre incidentes de IA.</span><span lang="en">Founder of EmpatIA Lab, which promotes the ethical use of AI. He helped draft Peru's AI regulation and sits on the OECD expert group on AI incidents.</span></p></li>
     </ul>
-    <p class="note"><span lang="es">Los nombres se publicarán próximamente.</span><span lang="en">Names will be published soon.</span></p>
+    <div class="mod"><h3><span lang="es">Modera</span><span lang="en">Moderator</span></h3><p class="who">Víctor Román</p><p><span lang="es">Periodista y divulgador científico, con más de diez años cubriendo ciencia y tecnología. Cofundador de la Asociación Peruana de Periodistas y Comunicadores de Ciencia.</span><span lang="en">Journalist and science communicator who has covered science and technology for more than ten years. Co-founder of the Peruvian Association of Science Journalists and Communicators.</span></p></div>
   </div>
 </section>
 
@@ -187,14 +191,14 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
   <div class="wrap attend">
     <div>
       <h2><span lang="es">Asistencia</span><span lang="en">Attending</span></h2>
-      <p><span lang="es">Las vacantes son limitadas (de 50 a 70 participantes) y se asignan tras revisar las postulaciones.</span><span lang="en">Places are limited (50–70) and will be allocated on the basis of applications.</span></p>
+      <p><span lang="es">Hay 50 vacantes, que se asignarán tras revisar las postulaciones.</span><span lang="en">There are 50 places, allocated by application.</span></p>
       <p><span lang="es">El foro está pensado para asesores del Senado y de la Cámara de Diputados, equipos técnicos de ministerios y organismos reguladores, periodistas, abogados y organizaciones de la sociedad civil. Tendrán prioridad quienes diseñan o aplican políticas públicas, dentro o fuera del Estado. No hace falta saber de tecnología.</span><span lang="en">The forum is meant for staff of the Senate and the Chamber of Deputies, technical teams at ministries and regulators, journalists, lawyers and civil-society organisations. Priority will be given to people who work on public policy, in government or outside it. No technical knowledge is needed.</span></p>
     </div>
     <div class="apply">
-      <h3><span lang="es">¿Quieres participar?</span><span lang="en">Want to take part?</span></h3>
-      <p><span lang="es">Completa el formulario de postulación. Toma unos 5 minutos.</span><span lang="en">Fill in the application form. It takes about 5 minutes.</span></p>
+      <h3><span lang="es">Postulación</span><span lang="en">How to apply</span></h3>
+      <p><span lang="es">Completa el formulario de postulación. Toma unos cinco minutos.</span><span lang="en">Fill in the application form. It takes about 5 minutes.</span></p>
       <a class="go" href="/postula/"><span lang="es">Postula</span><span lang="en">Apply</span></a>
-      <p class="where"><span lang="es"><b>Lugar:</b> Lima</span><span lang="en"><b>Venue:</b> Lima</span></p>
+      <p class="where"><span lang="es"><b>Sábado 9 de enero, 10:00 a. m.</b> · UTEC, Barranco (Lima)</span><span lang="en"><b>Saturday 9 January, 10:00</b> · UTEC, Barranco (Lima)</span></p>
     </div>
   </div>
 </section>
@@ -220,14 +224,14 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
          B('¿Qué derechos pueden verse afectados?','Which rights could be affected?'),
          B('¿Qué exige hoy el reglamento y dónde están los vacíos?','What does the regulation require today, and where are the gaps?')]},
     {t:'10:45', h:B('Los riesgos de la IA avanzada','The risks of advanced AI'),
-      s:B('Qué podrán hacer estos sistemas en los próximos años y por qué preocupa.','What these systems may be able to do in the next few years, and why that is a concern.'),
+      s:B('Qué podrán hacer estos sistemas en los próximos años y por qué preocupa.','What these systems may soon be able to do, and why it matters.'),
       q:[B('¿Qué tan rápido avanzan estos sistemas?','How fast are these systems advancing?'),
          B('¿Qué significa perder el control de un sistema de IA?','What does losing control of an AI system mean?'),
          B('¿Qué riesgos importan más en el caso peruano?','Which risks matter most for Peru?')]},
     {t:'11:20', h:B('Pausa','Break'), minor:true},
     {t:'11:35', h:B('Panel: ¿qué le falta a nuestra ley de IA?','Panel: what is missing from Peru\'s AI law?'),
       s:B('Qué cambios necesita la ley y quién debería impulsarlos.','What the law needs to change, and who should push for it.'),
-      q:[B('¿Por qué la norma no contempla la pérdida de control?','Why does the law not cover loss of control?'),
+      q:[B('¿Debería la norma ocuparse de la pérdida de control?','Should the law address loss of control?'),
          B('¿Quién supervisa el uso de IA en servicios críticos?','Who oversees AI use in critical services?'),
          B('¿Qué podría cambiar durante 2027?','What could change in 2027?')]},
     {t:'12:15', h:B('Diálogo abierto','Open discussion'), r:CH,
