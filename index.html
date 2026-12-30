@@ -229,27 +229,29 @@ footer a{color:var(--mute);display:inline-block;padding:10px 0}
   const B = (es, en) => `<span lang="es">${es}</span><span lang="en">${en}</span>`;
   const CH = B('Regla de Chatham House','Chatham House Rule');
   const prog = [
+    {t:'09:00', h:B('Registro de participantes, hasta las 9:45 a. m.','Registration, until 9:45 a.m.'), minor:true},
     {t:'10:00', h:B('Apertura','Opening'),
       s:B('Palabras de bienvenida del equipo organizador.','Welcome from the organisers.')},
-    {t:'10:15', h:B('Los riesgos de la IA avanzada','The risks of advanced AI'),
+    {t:'10:10', h:B('Los riesgos de la IA avanzada','The risks of advanced AI'),
       s:B('Qué podrán hacer estos sistemas en los próximos años y por qué preocupa.','What these systems may soon be able to do, and why it matters.'),
       q:[B('¿Qué tan rápido avanzan estos sistemas?','How fast are these systems advancing?'),
          B('¿Qué significa perder el control de un sistema de IA?','What does losing control of an AI system mean?'),
          B('¿Qué riesgos importan más en el caso peruano?','Which risks matter most for Peru?')]},
-    {t:'10:50', h:B('Caso: IA generativa en el Poder Judicial','Case: generative AI in Peru\'s courts'),
+    {t:'10:45', h:B('Caso: IA generativa en el Poder Judicial','Case: generative AI in Peru\'s courts'),
       s:B('Cómo se está usando la IA generativa en los juzgados peruanos y qué riesgos trae para los justiciables.','How generative AI is being used in Peruvian courts, and what can go wrong.'),
       q:[B('¿Quién responde por un acta redactada con ayuda de IA?','Who is accountable for a record drafted with AI?'),
          B('¿Qué derechos pueden verse afectados?','Which rights could be affected?'),
          B('¿Qué exige hoy el reglamento y dónde están los vacíos?','What does the regulation require today, and where are the gaps?')]},
-    {t:'11:20', h:B('Pausa','Break'), minor:true},
+    {t:'11:20', h:B('<i>Coffee break</i>','Coffee break'), minor:true},
     {t:'11:35', h:B('Panel: ¿qué le falta a nuestra ley de IA?','Panel: what is missing from Peru\'s AI law?'),
       s:B('Qué cambios necesita la ley y quién debería impulsarlos.','What the law needs to change, and who should push for it.'),
       q:[B('¿Debería la norma ocuparse de la pérdida de control?','Should the law address loss of control?'),
          B('¿Quién supervisa el uso de IA en servicios críticos?','Who oversees AI use in critical services?'),
          B('¿Qué podría cambiar durante 2027?','What could change in 2027?')]},
-    {t:'12:15', h:B('Diálogo abierto','Open discussion'), r:CH,
+    {t:'12:35', h:B('Diálogo abierto','Open discussion'), r:CH,
       s:B('Conversación con los asistentes sobre qué puede hacer cada institución.','A conversation with attendees on what each institution can do.')},
-    {t:'12:50', h:B('Cierre','Closing')}
+    {t:'12:55', h:B('Cierre','Closing'),
+      s:B('Agradecimientos y una breve encuesta.','Thanks and a short survey.')}
   ];
   const T = t => { const [h,m] = t.split(':').map(Number); return B(`${h>12?h-12:h}:${String(m).padStart(2,'0')} ${h<12?'a. m.':'p. m.'}`, t); };
   document.getElementById('prog').innerHTML = prog.map(p =>
